@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff0f5;
+}
+
+header {
+  background: #d63384;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a:hover {
+  color: yellow;
+  text-decoration: underline;
+  transition: 0.3s;
+}
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background: white;
+  color: #d63384;
+  transition: 0.3s;
+}
+
+.hero {
+  text-align: center;
+  padding: 20px;
+}
+
+.hero img {
+  width: 80%;
+  max-width: 400px;
+}
+
+section {
+  padding: 20px;
+  text-align: center;
+}
+
+.gallery img {
+  width: 30%;
+  margin: 10px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin: auto;
+}
+
+input, textarea {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: #d63384;
+  color: white;
+  padding: 10px;
+  border: none;
+}
+
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+.price-card {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.testimonial {
+  background: #ffe4ec;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 10px;
+}
+.hero {
+    background-image: url('images/Logo.png.jpeg');/* changed to .jpeg */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 120px 20px;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.75);
+}
